@@ -1,4 +1,4 @@
-text = input("Enter a word or phrase: ")
+text = input("Enter a phrase: ")
 
 # Remove spaces and convert to lowercase
 cleaned = text.replace(" ", "").lower()
